@@ -1,20 +1,20 @@
 {
-  "name": "singer_sdk",
-  "package": "singer-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة singer_sdk — مكتبة singer_sdk للغة APL للغة APL",
-  "description": "مكتبة singer_sdk للغة APL. كلمات عربية للغة APL تلف حزمة singer_sdk.",
-  "entry": "singer_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "singer-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "singer_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-singer_sdk"
+ "name": "singer_sdk",
+ "package": "singer-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة singer_sdk للغة APL",
+ "description": "مكتبة singer_sdk للغة APL. كلمات عربية للغة APL تلف حزمة singer_sdk.",
+ "entry": "singer_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "singer-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "singer_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-singer_sdk"
 }
